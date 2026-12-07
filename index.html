@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MB Films — Filmmaking y Edición</title>
+<meta name="description" content="Filmmaking y edición de video. Reels, eventos, contenido para marcas. Historias contadas con luz, ritmo y color.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="nav__logo">MB<span>Films</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#contacto" class="btn btn--sm">Cotizar</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <img class="hero__still" src="assets/img/hero-poster.jpg" alt="">
+    <video id="heroVideo" autoplay muted loop playsinline>
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__overlay"></div>
+  </div>
+
+  <div class="hero__content">
+    <p class="eyebrow">Filmmaking · Edición · Color</p>
+    <h1 class="hero__title">Historias que<br><em>se sienten</em></h1>
+    <p class="hero__text">
+      Video para marcas, eventos y redes sociales. Del primer plano al corte final,
+      con la atención que tu historia merece.
+    </p>
+    <div class="hero__actions">
+      <a href="#portafolio" class="btn">Ver portafolio</a>
+      <a href="#contacto" class="btn btn--ghost">Hablemos</a>
+    </div>
+  </div>
+
+  <a href="#servicios" class="hero__scroll" aria-label="Bajar">
+    <span class="hero__scroll-line"></span>
+  </a>
+</section>
+
+<!-- SERVICIOS -->
+<section class="section" id="servicios">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow">Servicios</p>
+      <h2 class="section__title">Lo que hago</h2>
+      <p class="section__sub">Producción completa o solo la parte que necesites. Cada proyecto se arma a medida.</p>
+    </header>
+
+    <div class="track track--accion reveal">
+      <div class="track__head">
+        <span class="track__tag">Acción</span>
+        <h3 class="track__name">Ritmo, movimiento, energía</h3>
+        <p class="track__desc">Para cuando el video tiene que agarrar a alguien en los primeros tres segundos.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <span class="service__num">01</span>
+          <h3>Reels dinámicos</h3>
+          <p>Verticales con corte rápido para Instagram y TikTok: gancho inmediato, ritmo marcado al beat y una estética que no parece publicidad.</p>
+        </article>
+        <article class="service">
+          <span class="service__num">02</span>
+          <h3>Dron y tomas aéreas</h3>
+          <p>Vuelos de apertura, seguimientos y planos imposibles que le dan escala a tu espacio, tu finca o tu evento.</p>
+        </article>
+        <article class="service">
+          <span class="service__num">03</span>
+          <h3>Deporte y aventura</h3>
+          <p>Rutas, entrenamientos, actividades al aire libre. Cámara en mano y en movimiento, sin perder el detalle.</p>
+        </article>
+        <article class="service">
+          <span class="service__num">04</span>
+          <h3>Eventos en vivo</h3>
+          <p>Cobertura del día completo con resumen ágil para redes en 48 horas, mientras la gente todavía está hablando del evento.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="track track--relax reveal">
+      <div class="track__head">
+        <span class="track__tag">Relax</span>
+        <h3 class="track__name">Calma, atmósfera, detalle</h3>
+        <p class="track__desc">Para cuando lo que hay que transmitir es una sensación, no una lista de cosas.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <span class="service__num">01</span>
+          <h3>Video ambiental</h3>
+          <p>Planos largos, cámara lenta y sonido natural. Piezas contemplativas que invitan a quedarse mirando.</p>
+        </article>
+        <article class="service">
+          <span class="service__num">02</span>
+          <h3>Naturaleza y paisaje</h3>
+          <p>Luz de amanecer, campo, estaciones del año. El entorno contado con paciencia y sin apuro.</p>
+        </article>
+        <article class="service">
+          <span class="service__num">03</span>
+          <h3>Gastronomía y detalle</h3>
+          <p>Mesas, texturas, manos trabajando. Macro y planos cortos que hacen que se sienta el sabor desde la pantalla.</p>
+        </article>
+        <article class="service">
+          <span class="service__num">04</span>
+          <h3>Turismo rural</h3>
+          <p>Alojamientos, fincas y espacios de descanso presentados como lo que son: un lugar al que dan ganas de ir.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPO -->
+<section class="section section--alt" id="equipo">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow">Equipo</p>
+      <h2 class="section__title">Con qué grabo</h2>
+      <p class="section__sub">Dos cámaras que se complementan: una para seguir la acción de cerca, otra para capturarlo todo a la vez.</p>
+    </header>
+
+    <div class="gear">
+      <article class="gear__card reveal">
+        <div class="gear__lens" aria-hidden="true"></div>
+        <span class="gear__brand">DJI</span>
+        <h3 class="gear__model">Osmo Pocket 3</h3>
+        <p class="gear__desc">
+          Sensor de 1 pulgada con estabilizador mecánico de tres ejes. Cabe en un bolsillo
+          y da imagen de cine: seguimiento automático del sujeto, color cuidado y muy buen
+          comportamiento con poca luz. Es la que uso para moverme entre la gente sin que
+          nadie note que estoy grabando.
+        </p>
+        <ul class="gear__specs">
+          <li>4K a 120 fps</li>
+          <li>Sensor 1"</li>
+          <li>Gimbal 3 ejes</li>
+          <li>Vertical nativo</li>
+        </ul>
+      </article>
+
+      <article class="gear__card gear__card--alt reveal">
+        <div class="gear__lens" aria-hidden="true"></div>
+        <span class="gear__brand">GoPro</span>
+        <h3 class="gear__model">Max 360</h3>
+        <p class="gear__desc">
+          Cámara 360 que graba en todas las direcciones a la vez, así que el encuadre se
+          decide después, en edición. Estabilización extrema y horizonte siempre nivelado,
+          resistente al agua y al polvo. Perfecta para planos imposibles, movimiento y
+          exteriores exigentes.
+        </p>
+        <ul class="gear__specs">
+          <li>360° en 5.6K</li>
+          <li>Max HyperSmooth</li>
+          <li>Sumergible</li>
+          <li>Reencuadre libre</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PORTAFOLIO -->
+<section class="section" id="portafolio">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow">Portafolio</p>
+      <h2 class="section__title">Trabajos recientes</h2>
+      <p class="section__sub">Una selección. Toca cualquier pieza para verla completa.</p>
+    </header>
+  </div>
+
+  <div class="container">
+    <div class="work" id="work">
+      <!-- Los proyectos se generan desde js/main.js -->
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section contact" id="contacto">
+  <div class="container contact__grid">
+    <div class="contact__intro reveal">
+      <p class="eyebrow">Contacto</p>
+      <h2 class="section__title">Cuéntame tu idea</h2>
+      <p class="section__sub">
+        Escríbeme con lo que tengas en mente —aunque sea una idea suelta— y te respondo
+        con una propuesta y un presupuesto en menos de 24 horas.
+      </p>
+      <ul class="contact__list">
+        <li><a href="mailto:macg2156@gmail.com">macg2156@gmail.com</a></li>
+      </ul>
+    </div>
+
+    <div class="form-wrap reveal">
+      <p class="form__done" id="formDone" hidden>
+        <strong>¡Mensaje enviado!</strong>
+        Te respondo en menos de 24 horas.
+      </p>
+
+      <form class="form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="eba42bdf-6395-4666-af90-c4339e8763f0">
+        <input type="hidden" name="subject" value="Nueva consulta desde la web MB Films">
+        <input type="hidden" name="from_name" value="MB Films Web">
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="field">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="Nombre" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="type">Tipo de proyecto</label>
+          <select id="type" name="Tipo de proyecto">
+            <option>Reels / contenido social</option>
+            <option>Evento o celebración</option>
+            <option>Video para marca</option>
+            <option>Dron y tomas aéreas</option>
+            <option>Solo edición</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="Mensaje" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--full">Enviar mensaje</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#hero" class="nav__logo">MB<span>Films</span></a>
+    <p>&copy; <span id="year"></span> MB Films. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Reproductor de video" hidden>
+  <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+  <div class="lightbox__stage" id="lightboxStage"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
